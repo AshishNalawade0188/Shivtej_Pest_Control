@@ -6,7 +6,6 @@
 <title>Shivtej Pest Control Services | Otur, Junnar, Pune</title>
 <meta name="description" content="Herbal and safe pest control in Junnar and Ambegaon, Pune. Book online.">
 <meta name="theme-color" content="#0B2016">
-<link rel="manifest" href="manifest.json">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Shivtej Pest Control Services","telephone":"+919130320188","email":"shivtejpestcontrol@gmail.com","address":{"@type":"PostalAddress","streetAddress":"At Post Otur","addressLocality":"Junnar","addressRegion":"Maharashtra","addressCountry":"IN"},"areaServed":["Junnar","Ambegaon","Otur","Narayangaon","Manchar","Ghodegaon"]}</script>
@@ -15,7 +14,7 @@
 --grad:linear-gradient(135deg,#D9A22A,#F6D77E);--gradg:linear-gradient(135deg,#0B2016,#1d5236);
 --serif:"Playfair Display",Georgia,serif;--sans:"Noto Sans","Noto Sans Devanagari",system-ui,Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font:16.5px/1.65 var(--sans);color:var(--ink);background:var(--page);overflow-x:hidden}
+body{margin:0;font:16.5px/1.65 var(--sans);color:var(--ink);background:var(--page);overflow-x:hidden;touch-action:manipulation}
 h1,h2,h3{font-family:var(--serif),var(--sans);color:var(--forest);line-height:1.25;margin:0 0 .5em}
 h2{font-size:clamp(1.7rem,4vw,2.5rem)}h3{font-size:1.12rem}p{margin:0 0 1em}a{color:var(--forest)}
 h2.t::after{content:"";display:block;width:70px;height:3px;border-radius:4px;background:var(--grad);margin:12px 0 0}
@@ -28,11 +27,12 @@ img,svg{max-width:100%;display:block}:focus-visible{outline:3px solid var(--gold
 .btn{display:inline-block;border:0;border-radius:40px;padding:13px 28px;font:700 1rem var(--sans);background:var(--gradg);color:#fff;text-decoration:none;cursor:pointer;min-height:48px;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 18px rgba(11,32,22,.25);text-align:center}
 .btn:hover{transform:translateY(-3px);box-shadow:0 14px 26px rgba(11,32,22,.3)}
 .btn.g{background:var(--grad);color:#2a1d00;box-shadow:0 8px 20px rgba(217,162,42,.4)}.btn.o{background:#fff;color:var(--forest)}.btn.s{padding:9px 20px;min-height:0;font-size:.9rem}
+.btn.wa{background:#1fa855;color:#fff;box-shadow:0 8px 20px rgba(31,168,85,.4)}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 .pop{animation:pop .5s both}@keyframes pop{from{opacity:0;transform:translateY(16px)}}
 .hidden{display:none!important}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
 
-/* top + header */
 .top{background:#06130c;color:#d9e8d4;font-size:.86rem}.top .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;padding:8px 20px}
 .top a{color:#fff;text-decoration:none;margin-right:16px}
 header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:box-shadow .2s}
@@ -51,11 +51,10 @@ nav a:not(.btn):hover{color:var(--leaf)}
 .sub{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--line);border-radius:12px;min-width:240px;padding:8px 0;box-shadow:0 16px 32px rgba(0,0,0,.14)}
 .sub a{display:block;padding:8px 18px;font-weight:400}.sub a:hover{background:var(--sage)}li:hover>.sub,li:focus-within>.sub{display:block}
 .langs{display:flex;border:1.5px solid var(--forest);border-radius:10px;overflow:hidden}
-.langs button{border:0;background:#fff;color:var(--forest);padding:6px 11px;font:700 .85rem var(--sans);cursor:pointer;min-height:36px}
+.langs button{border:0;background:#fff;color:var(--forest);padding:6px 11px;font:700 .85rem var(--sans);cursor:pointer;min-height:40px}
 .langs button.on{background:var(--forest);color:var(--gold2)}
 .burger{display:none;font-size:1.9rem;background:none;border:0;cursor:pointer;color:var(--forest);min-width:46px;min-height:46px}
 
-/* hero */
 .slider{position:relative;overflow:hidden;background:var(--forest);isolation:isolate}
 .slider::before,.slider::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);z-index:-1;animation:blob 9s ease-in-out infinite alternate}
 .slider::before{width:380px;height:380px;background:rgba(46,158,91,.55);left:-100px;top:-80px}
@@ -96,7 +95,6 @@ nav a:not(.btn):hover{color:var(--leaf)}
 .licg div{border:1.5px solid var(--gold);border-radius:16px;padding:12px 20px;background:linear-gradient(#fff,#fffaf0);text-align:center}
 .licg small{display:block;color:#5b6657}.licg strong{color:var(--forest)}
 
-/* forms */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
 .card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 14px 40px rgba(11,32,22,.1)}
 .gold-card{border:1.5px solid var(--gold);background:linear-gradient(#fff,#fffaf0)}
@@ -107,11 +105,10 @@ select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/s
 input:focus,select:focus,textarea:focus{border-color:var(--leaf);outline:3px solid rgba(46,158,91,.2)}
 .mob{display:flex}.mob span{padding:12px;background:var(--sage);border:1.5px solid #b6c4ae;border-right:0;border-radius:12px 0 0 12px;display:grid;place-items:center;font-weight:600}.mob input{border-radius:0 12px 12px 0}
 .err{color:#a3281c;font-size:.9rem;min-height:1.2em;margin:4px 0 0}.ok{color:#1d6b3a;font-weight:600}
-.note{font-size:.85rem;color:#5b6657}.otp{letter-spacing:.5em;font-size:1.5rem;text-align:center}
-.mini{border:1.5px solid var(--forest);background:#fff;color:var(--forest);border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer}
+.note{font-size:.85rem;color:#5b6657}
 .photo{margin-top:20px}
+.donebig{width:100%;font-size:1.1rem;padding:16px 20px}
 
-/* services */
 .grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .svc{background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid rgba(217,162,42,.45);border-radius:22px;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;backdrop-filter:blur(6px);color:#e4eede}
 .svc:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(0,0,0,.4);border-color:var(--gold2)}
@@ -147,9 +144,12 @@ input:focus,select:focus,textarea:focus{border-color:var(--leaf);outline:3px sol
 .steps{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}.steps div{counter-increment:s;padding-left:60px;position:relative}
 .steps div::before{content:counter(s);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;background:var(--gradg);color:var(--gold2);display:grid;place-items:center;font:700 1.1rem var(--serif);box-shadow:0 0 0 3px var(--gold)}
 
-/* reviews, gallery, tips */
 .rg{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:30px}
-.rc .stars{color:var(--gold);font-size:1.2rem;letter-spacing:2px}.rc p{margin:8px 0 12px}.rc small{color:#5b6657}
+.stars{color:var(--gold);font-size:1.2rem;letter-spacing:2px}.rc p{margin:8px 0 12px}.rc small{color:#5b6657}
+.avg{font-size:1.25rem;margin:0}
+.starpick{display:flex;gap:2px;justify-content:center;margin:10px 0 0}
+.starpick button{background:none;border:0;font-size:2.4rem;line-height:1;color:#c9d2c3;min-width:52px;min-height:52px;cursor:pointer;padding:0;transition:transform .15s}
+.starpick button.on{color:var(--gold)}.starpick button:active{transform:scale(1.2)}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:6px;border-radius:16px;overflow:hidden}.ba figure{margin:0;position:relative}
 .ba img{width:100%;aspect-ratio:4/3;object-fit:cover}.ba figcaption{position:absolute;left:8px;top:8px;background:rgba(11,32,22,.85);color:var(--gold2);padding:2px 10px;border-radius:20px;font-size:.8rem;font-weight:700}
 .tip h3{color:var(--forest)}.tip{border-left:6px solid var(--leaf)}
@@ -163,21 +163,23 @@ footer{background:var(--gradg);color:#dfe8da;padding:56px 0 0;font-size:.95rem;b
 dialog{border:0;border-radius:22px;max-width:560px;width:calc(100% - 32px);padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.4)}dialog::backdrop{background:rgba(6,19,12,.65)}
 
 @media(max-width:1020px){nav ul{gap:12px}nav a{font-size:.88rem}.bt b{font-size:2rem}.logo{width:76px;height:76px}}
-@media(max-width:860px){.two{grid-template-columns:1fr;gap:30px}section{padding:52px 0}.burger{display:block}
+@media(max-width:860px){.two{grid-template-columns:1fr;gap:26px}#book .two>:last-child{order:-1}section{padding:48px 0}.burger{display:block}
 header .wrap{min-height:84px}header.sh .wrap{min-height:66px}
 .brand{gap:10px}.logo{width:58px;height:58px;box-shadow:0 0 0 3px var(--gold)}header.sh .logo{width:48px;height:48px}
 .bt b{font-size:1.65rem}header.sh .bt b{font-size:1.4rem}.bt i{font-size:.66rem;letter-spacing:.26em}
 nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;max-height:80vh;overflow:auto}nav.open{display:block}
-nav ul{flex-direction:column;align-items:flex-start;gap:14px}nav a{font-size:1rem}.sub{display:block;position:static;border:0;box-shadow:none;padding:0 0 0 12px}
+nav ul{flex-direction:column;align-items:flex-start;gap:14px}nav a{font-size:1rem;display:inline-block;padding:4px 0}.sub{display:block;position:static;border:0;box-shadow:none;padding:0 0 0 12px}
 .top .wrap>div:last-child{display:none}
 .slide{min-height:auto;padding:36px 0 8px}.slide .wrap{padding-right:20px}.slide h1{max-width:100%}
 .hero-m{position:relative;right:auto;bottom:auto;margin:6px auto 0;width:min(60vw,240px)}
 .arrow{display:none}.dots{position:static;justify-content:center;padding:6px 0}
 .badges{position:static;padding:10px 0 18px}.badges .wrap{justify-content:center}.plan.hot{transform:none}
-.pgrid{grid-template-columns:1fr}.mapbox iframe{height:320px}
+.pgrid{grid-template-columns:1fr}.mapbox iframe{height:320px}.card{padding:22px}
+.btnrow .btn{flex:1}
 .float{left:0;right:0;bottom:0;flex-direction:row;gap:0;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15);padding-bottom:env(safe-area-inset-bottom)}
 .float a,.float button{flex:1;border-radius:0;box-shadow:none;text-align:center;padding:14px 6px;font-size:.92rem}
-.float button{flex:0 0 52px}body{padding-bottom:62px}.toast{bottom:76px}}
+.float button{flex:0 0 52px}body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}.toast{bottom:76px}}
+@media(max-width:480px){.wrap{padding:0 16px}.bd{font-size:.76rem}.chips button,.pick button{flex:1 1 44%}.starpick button{min-width:48px}}
 @media(max-width:380px){.bt b{font-size:1.4rem}.bt i{letter-spacing:.18em}.logo{width:50px;height:50px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
 </style>
@@ -243,14 +245,12 @@ nav ul{flex-direction:column;align-items:flex-start;gap:14px}nav a{font-size:1re
    <label for="treat" data-i="l_treat">Type of treatment</label><select id="treat"></select><p class="err" id="e_treat"></p>
    <label for="time" data-i="l_time">Preferred time</label><select id="time"></select>
    <label for="addr" data-i="l_addr">Your address</label><textarea id="addr" rows="2"></textarea><p class="err" id="e_addr"></p>
+   <input class="hp" id="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
    <p style="margin-top:14px"><button class="btn g" type="submit" id="submitBtn" style="width:100%"></button></p>
-   <p class="note" id="formNote"></p></form>
-  <div id="otpBox" class="hidden"><p data-i="otp_sent"></p>
-   <input id="otp" class="otp" type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code"><p class="err" id="e_otp"></p>
-   <p><button class="btn" type="button" id="verify" style="width:100%" data-i="verify"></button></p>
-   <p class="note"><span id="timer"></span> <button type="button" class="mini" id="resend" disabled data-i="resend"></button></p></div>
+   <p class="note" data-i="n_book2"></p></form>
   <div id="doneBox" class="hidden"><h3 data-i="done_h"></h3><p>Booking ID: <strong id="bid"></strong></p>
-   <p data-i="done_p"></p><a class="btn" id="waOwner" target="_blank" rel="noopener" data-i="wa_send"></a></div>
+   <p data-i="done_p"></p><a class="btn wa donebig" id="waOwner" target="_blank" rel="noopener" data-i="wa_send"></a>
+   <p style="margin-top:14px"><button type="button" class="btn s o" id="newBook" style="border:1.5px solid var(--forest)" data-i="new_book"></button></p></div>
  </div></div></section>
 
 <section class="dark" id="services"><div class="wrap"><h2 class="t c" data-i="svc_h">Our services</h2><p class="c sub-t" data-i="svc_p"></p><div class="grid" id="svcGrid" style="margin-top:34px"></div></div></section>
@@ -281,19 +281,29 @@ nav ul{flex-direction:column;align-items:flex-start;gap:14px}nav a{font-size:1re
 
 <section><div class="wrap"><h2 class="t c" data-i="amc_h"></h2><div class="grid" id="amcGrid"></div></div></section>
 
-<section class="alt hidden" id="revSec"><div class="wrap c"><h2 class="t c" data-i="rev_h"></h2><p data-i="rev_p"></p><div class="rg" id="revList" style="text-align:left"></div>
- <p style="margin-top:26px"><a class="btn g hidden" id="revBtn" target="_blank" rel="noopener" data-i="rev_btn"></a></p></div></section>
+<!-- REVIEWS + RATING FORM -->
+<section class="alt" id="revSec"><div class="wrap c"><h2 class="t c" data-i="rev_h"></h2><p class="avg" id="avgLine"></p><div class="rg" id="revList" style="text-align:left"></div>
+ <div class="card" id="rateCard" style="max-width:560px;margin:34px auto 0;text-align:left"><h3 data-i="rate_h"></h3><p data-i="rate_p"></p>
+  <form id="rateForm" novalidate>
+   <div class="starpick" id="starPick" role="radiogroup"></div><p class="err c" id="e_star"></p>
+   <label for="rn" data-i="r_name"></label><input id="rn" type="text" autocomplete="name">
+   <label for="rvil" data-i="r_village"></label><input id="rvil" type="text">
+   <label for="rt" data-i="r_text"></label><textarea id="rt" rows="3"></textarea><p class="err" id="e_rate"></p>
+   <input class="hp" id="rhp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <button class="btn g" type="submit" id="rateBtn" style="width:100%" data-i="r_send"></button></form>
+  <div class="hidden" id="rateDone"><p class="ok" data-i="r_thanks"></p><a class="btn wa" id="rateWa" target="_blank" rel="noopener" data-i="wa_send2"></a></div></div>
+ <p style="margin-top:26px"><a class="btn o hidden" id="revBtn" target="_blank" rel="noopener" style="border:2px solid var(--forest)" data-i="rev_btn"></a></p></div></section>
 
 <section class="hidden" id="galSec"><div class="wrap"><h2 class="t c" data-i="gal_h"></h2><div class="rg" id="galList"></div></div></section>
 
-<section class="alt" id="tips"><div class="wrap"><h2 class="t c" data-i="tips_h"></h2><p class="c" data-i="tips_p"></p><div class="rg" id="tipList"></div></div></section>
+<section id="tips"><div class="wrap"><h2 class="t c" data-i="tips_h"></h2><p class="c" data-i="tips_p"></p><div class="rg" id="tipList"></div></div></section>
 
-<section><div class="wrap" style="max-width:800px"><h2 class="t c" data-i="faq_h"></h2>
+<section class="alt"><div class="wrap" style="max-width:800px"><h2 class="t c" data-i="faq_h"></h2>
  <details class="faq"><summary data-i="fq1"></summary><p data-i="fa1"></p></details>
  <details class="faq"><summary data-i="fq2"></summary><p data-i="fa2"></p></details>
  <details class="faq"><summary data-i="fq3"></summary><p data-i="fa3"></p></details></div></section>
 
-<section class="alt" id="about"><div class="wrap two"><div><h2 class="t" data-i="ab_h"></h2>
+<section id="about"><div class="wrap two"><div><h2 class="t" data-i="ab_h"></h2>
  <p data-i="ab_p"></p><a class="btn g" href="#book" data-i="n_book"></a></div>
  <div class="card gold-card"><h3 data-i="why_h"></h3><ul class="ticks"><li data-i="w1"></li><li data-i="w2"></li><li data-i="w3"></li></ul></div></div></section>
 </main>
@@ -301,7 +311,7 @@ nav ul{flex-direction:column;align-items:flex-start;gap:14px}nav a{font-size:1re
 <footer id="contact"><div class="wrap"><div class="cols">
  <div><h3>Shivtej Pest Control</h3><p data-i="f_desc"></p><p data-i="top"></p></div>
  <div><h3 data-i="f_links"></h3><a href="#about" data-i="n_about"></a><a href="#services" data-i="n_services"></a><a href="#places" data-i="n_places"></a><a href="#tips" data-i="tips_h"></a><a href="#book" data-i="n_book"></a>
-  <button class="lk" type="button" data-doc="priv" data-i="priv"></button><button class="lk" type="button" data-doc="terms" data-i="terms"></button><button class="lk hidden" type="button" id="installBtn" data-i="install"></button></div>
+  <button class="lk" type="button" data-doc="priv" data-i="priv"></button><button class="lk" type="button" data-doc="terms" data-i="terms"></button></div>
  <div><h3 data-i="f_contact"></h3><p><span data-i="addr"></span><br><a href="tel:+919130320188">+91 91303 20188</a><a href="mailto:shivtejpestcontrol@gmail.com">shivtejpestcontrol@gmail.com</a></p></div></div>
  <div class="bar">&copy; <span id="yr"></span> Shivtej Pest Control Services. <span data-i="rights"></span></div></div></footer>
 
@@ -312,27 +322,16 @@ nav ul{flex-direction:column;align-items:flex-start;gap:14px}nav a{font-size:1re
 <script>
 /* ================= SETTINGS: EDIT THIS BLOCK ================= */
 const CFG={
- WA:"919130320188",
- /* BOOKING BACKEND: paste your Google Apps Script web-app URL. Empty = demo mode */
- API_URL:"",
- USE_OTP:false,            // true only after you connect an SMS/WhatsApp provider in the script
+ WA:"919130320188",        // all bookings and reviews are sent to this WhatsApp number
  GA_ID:"",                 // Google Analytics ID like "G-XXXXXXX" (optional)
- /* offers: set true ONLY if it is really true for your business */
- freeInspection:true, sameDay:true, payAfter:false,
- /* links (leave "" to hide) */
+ freeInspection:true, sameDay:true, payAfter:false,   // set true ONLY if really true
  social:{Facebook:"",Instagram:"",YouTube:"",Google:""},
- googleReview:"",          // your Google "write a review" link
- gbp:"",                   // your Google Business Profile link
- /* real numbers only, leave "" to hide */
+ googleReview:"", gbp:"",
  years:"",homes:"",customers:"",
- /* licences: [["Label","Number"]] , leave [] to hide */
- licences:[],
- /* real reviews only: {name:"",village:"",text:"",stars:5} */
- reviews:[],
- /* real before/after photos: {before:"images/b1.jpg",after:"images/a1.jpg"} */
- gallery:[],
- /* real recent bookings for popups: {village:"Otur",service:"Cockroach"} */
- recent:[]
+ licences:[],              // [["Label","Number"]]
+ reviews:[],               // real reviews: {name:"",village:"",text:"",stars:5}
+ gallery:[],               // {before:"images/b1.jpg",after:"images/a1.jpg"}
+ recent:[]                 // {village:"Otur",service:"Cockroach"}
 };
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -408,11 +407,11 @@ b1:"🌿 100% Herbal & Safe",b2:"🐾 Family & Pet Friendly",b3:"📍 Junnar & A
 st1:"Herbal and safe treatments",st2:"We inspect first, then treat",st3:"Local team, quick response",
 fi:"✔ Free inspection – pay only if you treat",sd:"⚡ Same-day / emergency service on request",pa:"✔ Pay after service is complete",
 lic_h:"Licence & registration",n_years:"Years of experience",n_homes:"Places treated",n_cust:"Customers served",
-ap_h:"Book an appointment",ap_p:"Fill the short form and we will call you to fix a convenient time.",visit:"Visit us",addr:"At Post Otur, Tal. Junnar, Dist. Pune",gbp:"Find us on Google",
+ap_h:"Book an appointment",ap_p:"Fill the short form and tap Submit. WhatsApp will open with your booking ready to send to us.",visit:"Visit us",addr:"At Post Otur, Tal. Junnar, Dist. Pune",gbp:"Find us on Google",
 photo_h:"Quick quote by photo",photo_p:"Send a photo of the pest or damage on WhatsApp and we will advise you.",photo_btn:"📷 Send photo on WhatsApp",photo_msg:"Hello, I am sending a photo of the pest problem. Please advise.",
 l_name:"Your name",l_mobile:"Mobile number",l_treat:"Type of treatment",l_time:"Preferred time",l_addr:"Your address",ph_addr:"House no., street, village / town",
-b_otp:"Send OTP",b_book:"Confirm booking",n_otp:"We send a 6-digit code to confirm your booking.",n_book2:"We will call you to confirm the date.",
-otp_sent:"Enter the 6-digit code sent to your mobile.",verify:"Confirm booking",resend:"Resend OTP",done_h:"Booking received",done_p:"We will call or WhatsApp you shortly to fix the date.",wa_send:"Send details on WhatsApp",
+b_book:"Submit booking",n_book2:"After you tap Submit, WhatsApp opens. Just press Send and we will call you to confirm.",
+done_h:"Almost done!",done_p:"If WhatsApp did not open, tap the green button below and press Send so we receive your booking.",wa_send:"Send booking on WhatsApp",new_book:"Make another booking",
 sel:"Select treatment",notsure:"Not sure, please advise",t_any:"Any time",t_m:"Morning",t_a:"Afternoon",t_e:"Evening",
 svc_h:"Our services",svc_p:"Tap Book on any service. We will inspect first.",book:"Book",
 pl_h:"Where we do pest control",pl_p:"Pest control is needed in many kinds of places. Here is where we work, from homes to farms.",
@@ -422,16 +421,17 @@ id_h:"Which pest is it?",id_p:"Where are you seeing the problem?",likely:"Likely
 how_h:"How it works",s1h:"Inspect",s1p:"We check the problem first and explain what we find.",s2h:"Treat",s2p:"We use only what is needed, with simple precautions.",s3h:"Follow up",s3p:"We call back to check the result.",
 sf_h:"Our safety promise",sf_p:"We inspect first and use the least material needed.",sf_b:"Before and after treatment",sf1:"Cover food and utensils",sf2:"Keep children, pets and elderly out of the room until dry",sf3:"Ventilate the room before returning",sf4:"Avoid wet-mopping treated areas for the time we advise",
 amc_h:"Maintenance plans",visits:"visits a year",quote:"Ask for a quote",
-rev_h:"What our customers say",rev_p:"Real feedback from our customers.",rev_btn:"Write a Google review",
+rev_h:"What our customers say",rev_btn:"Write a Google review",revs:"reviews",rev_empty:"Be the first to review us.",
+rate_h:"Rate our service",rate_p:"Used our service? Tell us how it went.",r_name:"Your name",r_village:"Village / town",r_text:"Your feedback",r_send:"Send review on WhatsApp",r_thanks:"Thank you! WhatsApp opened with your review. Press Send.",wa_send2:"Open WhatsApp again",v_stars:"Please choose a star rating.",v_rtext:"Please write a few words.",
 gal_h:"Before & after",gal_b:"Before",gal_a:"After",
 tips_h:"Pest tips",tips_p:"Simple advice to keep your home safe.",
 faq_h:"Common questions",fq1:"Are the products safe for children and pets?",fa1:"We use approved, low-odour products and explain simple precautions.",fq2:"How long does a treatment take?",fa2:"Most homes take 1 to 2 hours. Termite work can take longer.",fq3:"Do you give a warranty?",fa3:"Warranty depends on the service. We confirm it in writing.",
 ab_h:"About Us",ab_p:"Shivtej Pest Control Services is a local team from Otur, serving homes, shops, farms and godowns in Junnar and Ambegaon.",why_h:"Why choose us",w1:"Local technicians who know the area",w2:"Family-safe, low-odour treatments",w3:"Clear price before we start",
 f_desc:"Herbal and safe pest control for homes, shops and farms.",f_links:"Quick Links",f_contact:"Contact",rights:"Booking details are used only to serve your request.",
-priv:"Privacy Policy",terms:"Terms",install:"Install app",close:"Close",
-priv_b:"We collect your name, mobile number, address and treatment choice only to arrange your service and contact you. We do not sell your data. Contact us any time to ask for your details to be deleted.",
+priv:"Privacy Policy",terms:"Terms",close:"Close",
+priv_b:"We collect your name, mobile number, address and treatment choice only to arrange your service and contact you. Your details are sent to us on WhatsApp. We do not sell your data. Contact us any time to ask for your details to be deleted.",
 terms_b:"A booking is a request. The final date and charges are confirmed by our team after inspection. Any warranty is given in writing for the specific service. Please follow the safety precautions we advise.",
-v_name:"Enter your name.",v_mobile:"Enter a valid 10-digit mobile number.",v_treat:"Please select a treatment.",v_addr:"Enter your address.",v_otp:"Enter the correct 6-digit code.",v_net:"Could not connect. Please try again or call us.",rs:"Resend in ",
+v_name:"Enter your name.",v_mobile:"Enter a valid 10-digit mobile number.",v_treat:"Please select a treatment.",v_addr:"Enter your address.",
 pop:"{v} just booked {s}"},
 mr:{top:"जुन्नर आणि आंबेगाव तालुक्यात सेवा उपलब्ध, पुणे",eb:"ओतूर · जुन्नर · आंबेगाव",n_about:"आमच्याबद्दल",n_services:"सेवा",n_places:"कुठे कुठे सेवा",n_contact:"संपर्क",n_book:"बुक करा",call:"फोन करा",
 h1a:"कीटकांचा त्रास? आम्ही मदत करू!",p1a:"जुन्नर आणि आंबेगावमध्ये जलद, विश्वासार्ह कीटक नियंत्रण.",h1b:"तुमच्या कुटुंबासाठी हर्बल व सुरक्षित कीटक नियंत्रण",p1b:"घराभोवती कीटक रोखण्याचे सुरक्षित मार्ग.",h1c:"आधी तपासणी, मग वाळवी उपचार",p1c:"बांधकामापूर्वी व नंतर.",
@@ -439,11 +439,11 @@ b1:"🌿 १००% हर्बल व सुरक्षित",b2:"🐾 क�
 st1:"हर्बल व सुरक्षित उपचार",st2:"आधी तपासणी, मग उपचार",st3:"स्थानिक टीम, जलद प्रतिसाद",
 fi:"✔ मोफत तपासणी – उपचार केले तरच पैसे",sd:"⚡ विनंतीनुसार त्याच दिवशी / तातडीची सेवा",pa:"✔ सेवा पूर्ण झाल्यानंतर पेमेंट",
 lic_h:"परवाना व नोंदणी",n_years:"वर्षांचा अनुभव",n_homes:"ठिकाणी उपचार",n_cust:"ग्राहकांना सेवा",
-ap_h:"अपॉइंटमेंट बुक करा",ap_p:"छोटा फॉर्म भरा, सोयीची वेळ ठरवण्यासाठी आम्ही फोन करू.",visit:"आम्हाला भेट द्या",addr:"मु. पो. ओतूर, ता. जुन्नर, जि. पुणे",gbp:"Google वर शोधा",
+ap_h:"अपॉइंटमेंट बुक करा",ap_p:"छोटा फॉर्म भरून सबमिट करा. तुमचे बुकिंग तयार असलेले WhatsApp उघडेल.",visit:"आम्हाला भेट द्या",addr:"मु. पो. ओतूर, ता. जुन्नर, जि. पुणे",gbp:"Google वर शोधा",
 photo_h:"फोटो पाठवून झटपट अंदाज",photo_p:"कीटक किंवा नुकसानीचा फोटो WhatsApp वर पाठवा, आम्ही सल्ला देऊ.",photo_btn:"📷 WhatsApp वर फोटो पाठवा",photo_msg:"नमस्कार, कीटकाच्या समस्येचा फोटो पाठवत आहे. कृपया सल्ला द्या.",
 l_name:"तुमचे नाव",l_mobile:"मोबाईल नंबर",l_treat:"उपचाराचा प्रकार",l_time:"सोयीची वेळ",l_addr:"तुमचा पत्ता",ph_addr:"घर नं., रस्ता, गाव / शहर",
-b_otp:"OTP पाठवा",b_book:"बुकिंग निश्चित करा",n_otp:"बुकिंग निश्चित करण्यासाठी ६ अंकी कोड येईल.",n_book2:"तारीख निश्चित करण्यासाठी आम्ही फोन करू.",
-otp_sent:"मोबाईलवर आलेला ६ अंकी कोड टाका.",verify:"बुकिंग निश्चित करा",resend:"OTP पुन्हा पाठवा",done_h:"बुकिंग मिळाले",done_p:"तारीख ठरवण्यासाठी आम्ही लवकरच फोन किंवा WhatsApp करू.",wa_send:"WhatsApp वर माहिती पाठवा",
+b_book:"बुकिंग सबमिट करा",n_book2:"सबमिट केल्यावर WhatsApp उघडेल. फक्त Send दाबा, आम्ही खात्रीसाठी फोन करू.",
+done_h:"जवळपास पूर्ण!",done_p:"WhatsApp उघडले नसेल तर खालील हिरवे बटण दाबा व Send दाबा, म्हणजे आम्हाला बुकिंग मिळेल.",wa_send:"WhatsApp वर बुकिंग पाठवा",new_book:"आणखी एक बुकिंग करा",
 sel:"उपचार निवडा",notsure:"खात्री नाही, सल्ला द्या",t_any:"कधीही",t_m:"सकाळ",t_a:"दुपार",t_e:"संध्याकाळ",
 svc_h:"आमच्या सेवा",svc_p:"हवी त्या सेवेवर बुक दाबा. आम्ही आधी तपासणी करू.",book:"बुक करा",
 pl_h:"पेस्ट कंट्रोल कुठे कुठे केले जाते",pl_p:"कीटक, उंदीर, वाळवी व इतर उपद्रवी जीवांचा नायनाट करण्यासाठी विविध ठिकाणी पेस्ट कंट्रोलची गरज असते. घरापासून शेतापर्यंत आम्ही येथे सेवा देतो.",
@@ -453,16 +453,17 @@ id_h:"कोणता कीटक आहे?",id_p:"त्रास कुठ�
 how_h:"कसे चालते",s1h:"तपासणी",s1p:"आधी समस्या तपासून काय आढळले ते सांगतो.",s2h:"उपचार",s2p:"फक्त आवश्यक तेवढेच वापरतो, साध्या काळजीसह.",s3h:"पाठपुरावा",s3p:"निकाल कसा आहे ते विचारायला फोन करतो.",
 sf_h:"आमचे सुरक्षिततेचे वचन",sf_p:"आधी तपासणी करून कमीत कमी साहित्य वापरतो.",sf_b:"उपचाराच्या आधी व नंतर",sf1:"अन्न व भांडी झाकून ठेवा",sf2:"वाळेपर्यंत मुले, पाळीव प्राणी व वृद्धांना खोलीबाहेर ठेवा",sf3:"परत येण्यापूर्वी खोली हवेशीर करा",sf4:"सांगितलेल्या वेळेपर्यंत उपचारित जागा ओल्या कापडाने पुसू नका",
 amc_h:"देखभाल योजना",visits:"भेटी दरवर्षी",quote:"किंमत विचारा",
-rev_h:"आमचे ग्राहक काय म्हणतात",rev_p:"आमच्या ग्राहकांचे खरे अभिप्राय.",rev_btn:"Google वर रिव्ह्यू लिहा",
+rev_h:"आमचे ग्राहक काय म्हणतात",rev_btn:"Google वर रिव्ह्यू लिहा",revs:"रिव्ह्यू",rev_empty:"पहिला रिव्ह्यू तुमचा असू द्या.",
+rate_h:"आमच्या सेवेला रेटिंग द्या",rate_p:"आमची सेवा घेतली? अनुभव सांगा.",r_name:"तुमचे नाव",r_village:"गाव / शहर",r_text:"तुमचा अभिप्राय",r_send:"WhatsApp वर रिव्ह्यू पाठवा",r_thanks:"धन्यवाद! तुमच्या रिव्ह्यूसह WhatsApp उघडले. Send दाबा.",wa_send2:"WhatsApp पुन्हा उघडा",v_stars:"कृपया स्टार रेटिंग निवडा.",v_rtext:"कृपया थोडक्यात लिहा.",
 gal_h:"आधी आणि नंतर",gal_b:"आधी",gal_a:"नंतर",
 tips_h:"कीटक टिप्स",tips_p:"तुमचे घर सुरक्षित ठेवण्यासाठी सोपे सल्ले.",
 faq_h:"नेहमीचे प्रश्न",fq1:"उत्पादने मुले व पाळीव प्राण्यांसाठी सुरक्षित आहेत का?",fa1:"आम्ही मान्यताप्राप्त, कमी वासाची उत्पादने वापरतो व साध्या काळजी सांगतो.",fq2:"उपचाराला किती वेळ लागतो?",fa2:"बहुतेक घरांना १ ते २ तास लागतात. वाळवीच्या कामाला जास्त वेळ लागू शकतो.",fq3:"वॉरंटी मिळते का?",fa3:"वॉरंटी सेवेनुसार असते. आम्ही ती लेखी देतो.",
 ab_h:"आमच्याबद्दल",ab_p:"शिवतेज पेस्ट कंट्रोल सर्व्हिसेस ही ओतूर येथील स्थानिक टीम असून जुन्नर व आंबेगावमधील घरे, दुकाने, शेती व गोदामांना सेवा देते.",why_h:"आम्हालाच का निवडावे",w1:"परिसर ओळखणारे स्थानिक तंत्रज्ञ",w2:"कुटुंबासाठी सुरक्षित, कमी वासाचे उपचार",w3:"सुरू करण्यापूर्वी स्पष्ट किंमत",
 f_desc:"घरे, दुकाने व शेतीसाठी हर्बल व सुरक्षित कीटक नियंत्रण.",f_links:"जलद दुवे",f_contact:"संपर्क",rights:"बुकिंग माहिती फक्त तुमची विनंती पूर्ण करण्यासाठी वापरली जाते.",
-priv:"गोपनीयता धोरण",terms:"अटी",install:"अ‍ॅप इन्स्टॉल करा",close:"बंद करा",
-priv_b:"तुमची सेवा ठरवण्यासाठी व संपर्क करण्यासाठीच आम्ही तुमचे नाव, मोबाईल नंबर, पत्ता व उपचाराची निवड घेतो. तुमची माहिती आम्ही विकत नाही. माहिती हटवण्यासाठी कधीही संपर्क करा.",
+priv:"गोपनीयता धोरण",terms:"अटी",close:"बंद करा",
+priv_b:"तुमची सेवा ठरवण्यासाठी व संपर्क करण्यासाठीच आम्ही तुमचे नाव, मोबाईल नंबर, पत्ता व उपचाराची निवड घेतो. तुमची माहिती आम्हाला WhatsApp वर येते. तुमची माहिती आम्ही विकत नाही. माहिती हटवण्यासाठी कधीही संपर्क करा.",
 terms_b:"बुकिंग ही विनंती आहे. अंतिम तारीख व शुल्क तपासणीनंतर आमची टीम निश्चित करते. वॉरंटी असल्यास ती संबंधित सेवेसाठी लेखी दिली जाते. आम्ही सांगितलेल्या सुरक्षिततेच्या सूचना पाळा.",
-v_name:"नाव टाका.",v_mobile:"१० अंकी योग्य मोबाईल नंबर टाका.",v_treat:"कृपया उपचार निवडा.",v_addr:"पत्ता टाका.",v_otp:"योग्य ६ अंकी कोड टाका.",v_net:"जोडणी झाली नाही. पुन्हा प्रयत्न करा किंवा फोन करा.",rs:"पुन्हा पाठवा: ",
+v_name:"नाव टाका.",v_mobile:"१० अंकी योग्य मोबाईल नंबर टाका.",v_treat:"कृपया उपचार निवडा.",v_addr:"पत्ता टाका.",
 pop:"{v} येथील ग्राहकाने {s} बुक केले"},
 hi:{top:"जुन्नर और आंबेगांव तालुका, पुणे में सेवा उपलब्ध",eb:"ओतूर · जुन्नर · आंबेगांव",n_about:"हमारे बारे में",n_services:"सेवाएँ",n_places:"कहाँ-कहाँ सेवा",n_contact:"संपर्क",n_book:"बुक करें",call:"कॉल करें",
 h1a:"कीटों से परेशान? हम मदद करेंगे!",p1a:"जुन्नर और आंबेगांव में तेज़, भरोसेमंद कीट नियंत्रण।",h1b:"आपके परिवार के लिए हर्बल और सुरक्षित कीट नियंत्रण",p1b:"घर के आसपास कीटों को रोकने के सुरक्षित तरीके।",h1c:"पहले जाँच, फिर दीमक उपचार",p1c:"निर्माण से पहले और बाद में।",
@@ -470,11 +471,11 @@ b1:"🌿 100% हर्बल और सुरक्षित",b2:"🐾 पर�
 st1:"हर्बल और सुरक्षित उपचार",st2:"पहले जाँच, फिर उपचार",st3:"स्थानीय टीम, तुरंत सेवा",
 fi:"✔ मुफ़्त जाँच – उपचार करवाएँ तभी भुगतान",sd:"⚡ अनुरोध पर उसी दिन / आपातकालीन सेवा",pa:"✔ सेवा पूरी होने के बाद भुगतान",
 lic_h:"लाइसेंस और पंजीकरण",n_years:"साल का अनुभव",n_homes:"जगहों पर उपचार",n_cust:"ग्राहकों को सेवा",
-ap_h:"अपॉइंटमेंट बुक करें",ap_p:"छोटा फ़ॉर्म भरें, सुविधाजनक समय तय करने के लिए हम कॉल करेंगे।",visit:"हमसे मिलें",addr:"पोस्ट ओतूर, तालुका जुन्नर, जिला पुणे",gbp:"Google पर खोजें",
+ap_h:"अपॉइंटमेंट बुक करें",ap_p:"छोटा फ़ॉर्म भरकर सबमिट करें। आपकी बुकिंग के साथ तैयार WhatsApp खुलेगा।",visit:"हमसे मिलें",addr:"पोस्ट ओतूर, तालुका जुन्नर, जिला पुणे",gbp:"Google पर खोजें",
 photo_h:"फ़ोटो भेजकर जल्दी अनुमान",photo_p:"कीट या नुकसान की फ़ोटो WhatsApp पर भेजें, हम सलाह देंगे।",photo_btn:"📷 WhatsApp पर फ़ोटो भेजें",photo_msg:"नमस्कार, कीट की समस्या की फ़ोटो भेज रहा/रही हूँ। कृपया सलाह दें।",
 l_name:"आपका नाम",l_mobile:"मोबाइल नंबर",l_treat:"उपचार का प्रकार",l_time:"पसंदीदा समय",l_addr:"आपका पता",ph_addr:"मकान नं., सड़क, गाँव / शहर",
-b_otp:"OTP भेजें",b_book:"बुकिंग पक्की करें",n_otp:"बुकिंग की पुष्टि के लिए 6 अंकों का कोड आएगा।",n_book2:"तारीख पक्की करने के लिए हम कॉल करेंगे।",
-otp_sent:"मोबाइल पर आया 6 अंकों का कोड डालें।",verify:"बुकिंग पक्की करें",resend:"OTP दोबारा भेजें",done_h:"बुकिंग मिल गई",done_p:"तारीख तय करने के लिए हम जल्द कॉल या WhatsApp करेंगे।",wa_send:"WhatsApp पर जानकारी भेजें",
+b_book:"बुकिंग सबमिट करें",n_book2:"सबमिट करने पर WhatsApp खुलेगा। बस Send दबाएँ, पुष्टि के लिए हम कॉल करेंगे।",
+done_h:"लगभग पूरा!",done_p:"WhatsApp न खुला हो तो नीचे हरा बटन दबाएँ और Send दबाएँ, ताकि हमें बुकिंग मिल जाए।",wa_send:"WhatsApp पर बुकिंग भेजें",new_book:"एक और बुकिंग करें",
 sel:"उपचार चुनें",notsure:"पता नहीं, सलाह दें",t_any:"कभी भी",t_m:"सुबह",t_a:"दोपहर",t_e:"शाम",
 svc_h:"हमारी सेवाएँ",svc_p:"जिस सेवा के लिए चाहिए उस पर बुक दबाएँ। हम पहले जाँच करेंगे।",book:"बुक करें",
 pl_h:"पेस्ट कंट्रोल कहाँ-कहाँ किया जाता है",pl_p:"कीट, चूहे, दीमक और अन्य उपद्रवी जीवों को हटाने के लिए कई जगहों पर पेस्ट कंट्रोल की ज़रूरत होती है। घर से लेकर खेत तक हम यहाँ सेवा देते हैं।",
@@ -484,22 +485,23 @@ id_h:"कौन सा कीट है?",id_p:"समस्या कहाँ 
 how_h:"यह कैसे काम करता है",s1h:"जाँच",s1p:"पहले समस्या जाँचकर बताते हैं कि क्या मिला।",s2h:"उपचार",s2p:"सिर्फ़ ज़रूरी सामग्री, आसान सावधानियों के साथ।",s3h:"फ़ॉलो-अप",s3p:"नतीजा जानने के लिए हम वापस कॉल करते हैं।",
 sf_h:"हमारा सुरक्षा वादा",sf_p:"पहले जाँच करते हैं और कम से कम सामग्री इस्तेमाल करते हैं।",sf_b:"उपचार से पहले और बाद में",sf1:"खाना और बर्तन ढक दें",sf2:"सूखने तक बच्चों, पालतू जानवरों और बुज़ुर्गों को कमरे से बाहर रखें",sf3:"लौटने से पहले कमरे में हवा आने दें",sf4:"बताए गए समय तक उपचारित जगह पर गीला पोछा न लगाएँ",
 amc_h:"देखभाल योजनाएँ",visits:"विज़िट प्रति वर्ष",quote:"कोटेशन माँगें",
-rev_h:"हमारे ग्राहक क्या कहते हैं",rev_p:"हमारे ग्राहकों की असली राय।",rev_btn:"Google पर रिव्यू लिखें",
+rev_h:"हमारे ग्राहक क्या कहते हैं",rev_btn:"Google पर रिव्यू लिखें",revs:"रिव्यू",rev_empty:"पहला रिव्यू आपका हो।",
+rate_h:"हमारी सेवा को रेटिंग दें",rate_p:"हमारी सेवा ली? अपना अनुभव बताएँ।",r_name:"आपका नाम",r_village:"गाँव / शहर",r_text:"आपकी राय",r_send:"WhatsApp पर रिव्यू भेजें",r_thanks:"धन्यवाद! आपके रिव्यू के साथ WhatsApp खुला। Send दबाएँ।",wa_send2:"WhatsApp फिर खोलें",v_stars:"कृपया स्टार रेटिंग चुनें।",v_rtext:"कृपया कुछ शब्द लिखें।",
 gal_h:"पहले और बाद",gal_b:"पहले",gal_a:"बाद",
 tips_h:"कीट टिप्स",tips_p:"घर को सुरक्षित रखने के आसान सुझाव।",
 faq_h:"अक्सर पूछे जाने वाले सवाल",fq1:"क्या उत्पाद बच्चों और पालतू जानवरों के लिए सुरक्षित हैं?",fa1:"हम मान्य, कम गंध वाले उत्पाद इस्तेमाल करते हैं और आसान सावधानियाँ बताते हैं।",fq2:"उपचार में कितना समय लगता है?",fa2:"ज़्यादातर घरों में 1 से 2 घंटे लगते हैं। दीमक के काम में अधिक समय लग सकता है।",fq3:"क्या वारंटी मिलती है?",fa3:"वारंटी सेवा पर निर्भर है। हम उसे लिखित में देते हैं।",
 ab_h:"हमारे बारे में",ab_p:"शिवतेज पेस्ट कंट्रोल सर्विसेज़ ओतूर की स्थानीय टीम है, जो जुन्नर और आंबेगांव के घरों, दुकानों, खेतों और गोदामों में सेवा देती है।",why_h:"हमें क्यों चुनें",w1:"इलाके को जानने वाले स्थानीय तकनीशियन",w2:"परिवार के लिए सुरक्षित, कम गंध वाले उपचार",w3:"शुरू करने से पहले साफ़ कीमत",
 f_desc:"घरों, दुकानों और खेतों के लिए हर्बल और सुरक्षित कीट नियंत्रण।",f_links:"त्वरित लिंक",f_contact:"संपर्क",rights:"बुकिंग की जानकारी सिर्फ़ आपका अनुरोध पूरा करने के लिए इस्तेमाल होती है।",
-priv:"गोपनीयता नीति",terms:"शर्तें",install:"ऐप इंस्टॉल करें",close:"बंद करें",
-priv_b:"हम आपका नाम, मोबाइल नंबर, पता और उपचार की पसंद सिर्फ़ आपकी सेवा तय करने और संपर्क करने के लिए लेते हैं। हम आपका डेटा बेचते नहीं हैं। जानकारी हटवाने के लिए कभी भी संपर्क करें।",
+priv:"गोपनीयता नीति",terms:"शर्तें",close:"बंद करें",
+priv_b:"हम आपका नाम, मोबाइल नंबर, पता और उपचार की पसंद सिर्फ़ आपकी सेवा तय करने और संपर्क करने के लिए लेते हैं। आपकी जानकारी हमें WhatsApp पर मिलती है। हम आपका डेटा बेचते नहीं हैं। जानकारी हटवाने के लिए कभी भी संपर्क करें।",
 terms_b:"बुकिंग एक अनुरोध है। अंतिम तारीख और शुल्क जाँच के बाद हमारी टीम तय करती है। वारंटी, यदि हो, तो उस सेवा के लिए लिखित में दी जाती है। हमारी बताई सुरक्षा सावधानियों का पालन करें।",
-v_name:"नाम डालें।",v_mobile:"10 अंकों का सही मोबाइल नंबर डालें।",v_treat:"कृपया उपचार चुनें।",v_addr:"पता डालें।",v_otp:"सही 6 अंकों का कोड डालें।",v_net:"कनेक्ट नहीं हो सका। दोबारा कोशिश करें या कॉल करें।",rs:"दोबारा भेजें: ",
+v_name:"नाम डालें।",v_mobile:"10 अंकों का सही मोबाइल नंबर डालें।",v_treat:"कृपया उपचार चुनें।",v_addr:"पता डालें।",
 pop:"{v} के ग्राहक ने {s} बुक किया"}};
 const LI={en:0,mr:1,hi:2};let lang="en";
 const t=k=>T[lang][k]||T.en[k]||"";
 
-/* ===== TRACKING ===== */
-function track(name){try{if(window.gtag)gtag("event",name);if(CFG.API_URL)fetch(CFG.API_URL,{method:"POST",keepalive:true,headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action:"track",event:name})}).catch(()=>{})}catch(e){}}
+/* ===== OPTIONAL CLICK TRACKING (Google Analytics only) ===== */
+function track(name){try{if(window.gtag)gtag("event",name)}catch(e){}}
 if(CFG.GA_ID){const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+CFG.GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",CFG.GA_ID)}
 document.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;const h=a.getAttribute("href")||"";
  if(h.startsWith("tel:"))track("click_call");else if(h.includes("wa.me"))track("click_whatsapp");else if(h==="#book")track("click_book")});
@@ -513,6 +515,31 @@ function setMap(k){
 }
 $("mapTabs").onclick=e=>{const b=e.target.closest("button");if(b)setMap(b.dataset.k)};
 
+/* ===== WHATSAPP HELPER ===== */
+function waLink(msg){return "https://wa.me/"+WA+"?text="+encodeURIComponent(msg)}
+function openWa(url){const w=window.open(url,"_blank");if(!w)return false;return true}
+
+/* ===== REVIEWS (shown from CFG.reviews; new ones arrive by WhatsApp) ===== */
+function renderReviews(){
+ const a=CFG.reviews;
+ $("revList").innerHTML=a.map(r=>`<div class="card rc"><div class="stars">${"★".repeat(Math.max(1,Math.min(5,+r.stars||5)))}</div><p>“${esc(r.text)}”</p><small><b>${esc(r.name)}</b>${r.village?", "+esc(r.village):""}</small></div>`).join("");
+ if(a.length){const avg=a.reduce((s,r)=>s+(+r.stars||5),0)/a.length;$("avgLine").innerHTML=`<span class="stars">★</span> <b>${avg.toFixed(1)}</b> / 5 · ${a.length} ${t("revs")}`}
+ else $("avgLine").textContent=t("rev_empty");
+}
+let rating=0;
+$("starPick").innerHTML=[1,2,3,4,5].map(n=>`<button type="button" role="radio" aria-label="${n} star" data-s="${n}">★</button>`).join("");
+$("starPick").onclick=e=>{const b=e.target.closest("[data-s]");if(!b)return;rating=+b.dataset.s;$("e_star").textContent="";
+ document.querySelectorAll("#starPick button").forEach(x=>x.classList.toggle("on",+x.dataset.s<=rating))};
+$("rateForm").onsubmit=e=>{e.preventDefault();if($("rhp").value)return;
+ let ok=true;const set=(id,m)=>{$(id).textContent=m||"";if(m)ok=false};
+ set("e_star",rating?"":t("v_stars"));
+ set("e_rate",$("rn").value.trim().length<2?t("v_name"):($("rt").value.trim().length<3?t("v_rtext"):""));
+ if(!ok)return;
+ const msg=`New customer review\nRating: ${"★".repeat(rating)} (${rating}/5)\nName: ${$("rn").value.trim()}\nVillage: ${$("rvil").value.trim()||"-"}\nFeedback: ${$("rt").value.trim()}`;
+ const url=waLink(msg);$("rateWa").href=url;
+ $("rateForm").classList.add("hidden");$("rateDone").classList.remove("hidden");
+ openWa(url);track("review_sent")};
+
 /* ===== RENDER ===== */
 function render(){
  const L=LI[lang];
@@ -520,6 +547,7 @@ function render(){
  document.querySelectorAll("[data-i]").forEach(e=>{e.textContent=t(e.dataset.i)});
  document.querySelectorAll("#langs button").forEach(b=>b.classList.toggle("on",b.dataset.l===lang));
  $("addr").placeholder=t("ph_addr");
+ $("submitBtn").textContent=t("b_book");
  $("svcGrid").innerHTML=SV.map((s,i)=>`<article class="svc pop" style="animation-delay:${i*50}ms"><div class="ph" style="background-image:url(images/service-${i+1}.jpg)"><div class="ico"><svg viewBox="0 0 64 64">${ICONS[i]}</svg></div></div><div class="b"><h3>${s[0][L]}</h3><p>${s[1][L]}</p><a class="btn s g" href="#book" data-t="${s[0][0]}">${t("book")}</a></div></article>`).join("");
  $("placeGrid").innerHTML=PLACES.map((p,i)=>`<div class="card pl pop" style="animation-delay:${i*70}ms"><div class="pi">${p[0]}</div><h3>${p[1][L]}</h3><ul>${p[2].map(it=>`<li><b>${it[L][0]}:</b> ${it[L][1]}</li>`).join("")}</ul></div>`).join("");
  $("subMenu").innerHTML=SV.map(s=>`<a href="#services">${s[0][L]}</a>`).join("");
@@ -530,31 +558,20 @@ function render(){
  $("time").innerHTML=[["","t_any"],["Morning","t_m"],["Afternoon","t_a"],["Evening","t_e"]].map(o=>`<option value="${o[0]}">${t(o[1])}</option>`).join("");$("time").value=kt;
  $("pick").innerHTML=FIND.map((f,i)=>`<button type="button" data-f="${i}">${f[0][L]}</button>`).join("");
  $("idRes").classList.add("hidden");
- $("amcGrid").innerHTML=PLANS.map((p,i)=>`<div class="card plan pop${i==1?" hot":""}"><h3>${p[0][L]}</h3><p><strong>${p[1]} ${t("visits")}</strong></p><ul><li>${p[2][L]}</li></ul><a class="btn s g" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent("Maintenance plan: "+p[0][0])}">${t("quote")}</a></div>`).join("");
+ $("amcGrid").innerHTML=PLANS.map((p,i)=>`<div class="card plan pop${i==1?" hot":""}"><h3>${p[0][L]}</h3><p><strong>${p[1]} ${t("visits")}</strong></p><ul><li>${p[2][L]}</li></ul><a class="btn s g" target="_blank" rel="noopener" href="${waLink("Maintenance plan: "+p[0][0])}">${t("quote")}</a></div>`).join("");
  $("badges").innerHTML=["b1","b2","b3"].map(k=>`<span class="bd">${t(k)}</span>`).join("");
  const sk=SEAS[SEASON[new Date().getMonth()+1]||"n"][L];$("seasonT").textContent=sk[0];$("seasonP").textContent=sk[1];
- $("resend").textContent=t("resend");
  $("towns").innerHTML=TOWNS.map(x=>`<button type="button" data-town="${x[0]}">📍 ${x[L]}</button>`).join("");
  $("tipList").innerHTML=TIPS.map(x=>`<div class="card tip pop"><h3>${x[0][L]}</h3><p style="margin:0">${x[1][L]}</p></div>`).join("");
- $("submitBtn").textContent=t(CFG.API_URL&&!CFG.USE_OTP?"b_book":(CFG.API_URL?"b_otp":"b_otp"));
- if(CFG.API_URL&&!CFG.USE_OTP)$("submitBtn").textContent=t("b_book");
- $("formNote").textContent=(CFG.API_URL&&!CFG.USE_OTP)?t("n_book2"):t("n_otp");
- $("photoBtn").href="https://wa.me/"+WA+"?text="+encodeURIComponent(t("photo_msg"));
- /* offers */
+ $("photoBtn").href=waLink(t("photo_msg"));
  const off=[];if(CFG.freeInspection)off.push("fi");if(CFG.sameDay)off.push("sd");if(CFG.payAfter)off.push("pa");
  $("offer").classList.toggle("hidden",!off.length);$("offerList").innerHTML=off.map(k=>`<span>${t(k)}</span>`).join("");
- /* licences */
  $("licSec").classList.toggle("hidden",!CFG.licences.length);
  $("licList").innerHTML=CFG.licences.map(x=>`<div><small>${esc(x[0])}</small><strong>${esc(x[1])}</strong></div>`).join("");
- /* numbers */
  const st=[[CFG.years,"n_years"],[CFG.homes,"n_homes"],[CFG.customers,"n_cust"]].filter(x=>x[0]);
  $("statsSec").classList.toggle("hidden",!st.length);
  $("statsList").innerHTML=st.map(x=>`<div><b>${esc(x[0])}+</b><span>${t(x[1])}</span></div>`).join("");
- /* reviews */
- const showRev=CFG.reviews.length||CFG.googleReview;
- $("revSec").classList.toggle("hidden",!showRev);
- $("revList").innerHTML=CFG.reviews.map(r=>`<div class="card rc"><div class="stars">${"★".repeat(Math.max(1,Math.min(5,r.stars||5)))}</div><p>“${esc(r.text)}”</p><small><b>${esc(r.name)}</b>${r.village?", "+esc(r.village):""}</small></div>`).join("");
- /* gallery */
+ renderReviews();
  $("galSec").classList.toggle("hidden",!CFG.gallery.length);
  $("galList").innerHTML=CFG.gallery.map(g=>`<div class="ba"><figure><img loading="lazy" src="${esc(g.before)}" alt="${t("gal_b")}"><figcaption>${t("gal_b")}</figcaption></figure><figure><img loading="lazy" src="${esc(g.after)}" alt="${t("gal_a")}"><figcaption>${t("gal_a")}</figcaption></figure></div>`).join("");
  if($("dlg").open){const k=$("dlg").dataset.k;$("dlgT").textContent=t(k);$("dlgB").textContent=t(k+"_b")}
@@ -562,15 +579,13 @@ function render(){
 $("langs").onclick=e=>{const b=e.target.closest("button");if(!b)return;lang=b.dataset.l;render()};
 $("burger").onclick=()=>$("nav").classList.toggle("open");
 $("nav").addEventListener("click",e=>{if(e.target.closest("a"))$("nav").classList.remove("open")});
-addEventListener("scroll",()=>$("hd").classList.toggle("sh",scrollY>30));
+addEventListener("scroll",()=>$("hd").classList.toggle("sh",scrollY>30),{passive:true});
 $("waFloat").href=$("waQuick").href="https://wa.me/"+WA;$("yr").textContent=new Date().getFullYear();
 
-/* static links from settings */
 $("social").innerHTML=Object.entries(CFG.social).filter(x=>x[1]).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${x[0]}</a>`).join("");
 if(CFG.gbp){$("gbpBtn").href=CFG.gbp;$("gbpBtn").classList.remove("hidden")}
 if(CFG.googleReview){$("revBtn").href=CFG.googleReview;$("revBtn").classList.remove("hidden")}
 
-/* pest finder, book buttons, town chips, doc dialogs */
 $("pick").onclick=e=>{const b=e.target.closest("[data-f]");if(!b)return;const f=FIND[b.dataset.f],L=LI[lang];
  $("idRes").classList.remove("hidden");
  $("idRes").innerHTML=`<h3>${t("likely")}: ${f[1].map(i=>SV[i][0][L]).join(" / ")}</h3><p>${t("confirm")}</p><a class="btn g" href="#book" data-t="${SV[f[1][0]][0][0]}">${t("book_this")}</a>`};
@@ -580,11 +595,9 @@ document.addEventListener("click",e=>{
  const d=e.target.closest("[data-doc]");if(d){$("dlg").dataset.k=d.dataset.doc;$("dlgT").textContent=t(d.dataset.doc);$("dlgB").textContent=t(d.dataset.doc+"_b");$("dlg").showModal()}});
 $("dlgX").onclick=()=>$("dlg").close();
 
-/* scroll reveal */
-const io="IntersectionObserver"in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12}):null;
+const io="IntersectionObserver"in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.08}):null;
 document.querySelectorAll(".rv,section h2,.steps,.card:not(.pl):not(.tip):not(.rc)").forEach(el=>{if(!el.classList.contains("rv"))el.classList.add("rv");io?io.observe(el):el.classList.add("in")});
 
-/* hero slider */
 const sl=[...document.querySelectorAll(".slide")];let cur=0,auto;
 sl.forEach((_,i)=>{const d=document.createElement("button");d.setAttribute("aria-label","Slide "+(i+1));d.onclick=()=>go(i);$("dots").appendChild(d)});
 function go(n){cur=(n+sl.length)%sl.length;sl.forEach((s,i)=>s.classList.toggle("on",i===cur));[...$("dots").children].forEach((d,i)=>d.classList.toggle("on",i===cur))}
@@ -593,37 +606,22 @@ $("prev").onclick=()=>go(cur-1);$("next").onclick=()=>go(cur+1);
 ["mouseenter","touchstart"].forEach(v=>$("slider").addEventListener(v,stop,{passive:true}));["mouseleave","touchend"].forEach(v=>$("slider").addEventListener(v,play,{passive:true}));
 if(!matchMedia("(prefers-reduced-motion:reduce)").matches)play();go(0);
 
-/* ===== BOOKING ===== */
-async function api(p){const r=await fetch(CFG.API_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(p)});return r.json()}
-let demoOtp="",pending=null,tick=null;
+/* ===== BOOKING: submit -> WhatsApp message to +91 91303 20188 ===== */
 function validate(){let ok=true;const set=(id,m)=>{$(id).textContent=m||"";if(m)ok=false};
  set("e_name",$("name").value.trim().length<2?t("v_name"):"");set("e_mobile",/^[6-9]\d{9}$/.test($("mobile").value)?"":t("v_mobile"));
  set("e_treat",$("treat").value?"":t("v_treat"));set("e_addr",$("addr").value.trim().length<5?t("v_addr"):"");return ok}
-function startTimer(){let s=30;$("resend").disabled=true;clearInterval(tick);tick=setInterval(()=>{$("timer").textContent=s>0?t("rs")+s+"s ":"";if(s--<=0){clearInterval(tick);$("resend").disabled=false}},1000)}
-function showOtp(){$("bookForm").classList.add("hidden");$("otpBox").classList.remove("hidden");$("otp").value="";$("e_otp").textContent="";startTimer();$("otp").focus()}
-function finish(id){
- $("bid").textContent=id;$("bookForm").classList.add("hidden");$("otpBox").classList.add("hidden");$("doneBox").classList.remove("hidden");
- const m=`New booking ${id}\nName: ${pending.name}\nMobile: ${pending.mobile}\nTreatment: ${pending.treat}\nAddress: ${pending.addr}`+(pending.time?`\nTime: ${pending.time}`:"");
- $("waOwner").href="https://wa.me/"+WA+"?text="+encodeURIComponent(m);track("booking_done")}
-async function sendOtp(){
- if(!CFG.API_URL){demoOtp=String(Math.floor(100000+Math.random()*900000));alert("DEMO ONLY: your OTP is "+demoOtp);showOtp();return}
- try{const r=await api({action:"send_otp",mobile:pending.mobile});if(r.ok)showOtp();else $("e_addr").textContent=t("v_net")}catch(e){$("e_addr").textContent=t("v_net")}}
-$("bookForm").onsubmit=async e=>{e.preventDefault();if(!validate())return;
- pending={name:$("name").value.trim(),mobile:$("mobile").value,treat:$("treat").value,time:$("time").value,addr:$("addr").value.trim()};
- if(CFG.API_URL&&!CFG.USE_OTP){try{const r=await api({action:"book",mobile:pending.mobile,b:pending});if(r.ok)finish(r.id);else $("e_addr").textContent=t("v_net")}catch(x){$("e_addr").textContent=t("v_net")}return}
- sendOtp()};
-$("resend").onclick=sendOtp;
-$("verify").onclick=async()=>{
- if(!CFG.API_URL){if($("otp").value!==demoOtp){$("e_otp").textContent=t("v_otp");return}finish("SPC"+Date.now().toString().slice(-6));return}
- try{const r=await api({action:"verify_otp",mobile:pending.mobile,otp:$("otp").value,b:pending});if(r.ok)finish(r.id);else $("e_otp").textContent=t("v_otp")}catch(e){$("e_otp").textContent=t("v_net")}};
+$("bookForm").onsubmit=e=>{e.preventDefault();if(!validate())return;if($("hp").value)return;
+ const id="SPC"+Date.now().toString().slice(-6);
+ const when=new Date().toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"});
+ const msg=`*New Pest Control Booking*\nID: ${id}\nDate: ${when}\n\nName: ${$("name").value.trim()}\nMobile: ${$("mobile").value}\nTreatment: ${$("treat").value}\nPreferred time: ${$("time").value||"Any time"}\nAddress: ${$("addr").value.trim()}`;
+ const url=waLink(msg);
+ $("bid").textContent=id;$("waOwner").href=url;
+ $("bookForm").classList.add("hidden");$("doneBox").classList.remove("hidden");
+ $("doneBox").scrollIntoView({behavior:"smooth",block:"center"});
+ openWa(url);track("booking_done")};
+$("newBook").onclick=()=>{$("doneBox").classList.add("hidden");$("bookForm").reset();$("bookForm").classList.remove("hidden")};
 
-/* ===== SOCIAL-PROOF POPUP (only real entries from CFG.recent) ===== */
 if(CFG.recent.length){let n=0;setInterval(()=>{const r=CFG.recent[n++%CFG.recent.length];$("toast").textContent=t("pop").replace("{v}",r.village).replace("{s}",r.service);$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),5000)},14000)}
-
-/* ===== INSTALL AS APP ===== */
-let ip=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();ip=e;$("installBtn").classList.remove("hidden")});
-$("installBtn").onclick=async()=>{if(ip){ip.prompt();await ip.userChoice;ip=null;$("installBtn").classList.add("hidden")}};
-if("serviceWorker"in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 
 render();setMap("j");
 </script>
